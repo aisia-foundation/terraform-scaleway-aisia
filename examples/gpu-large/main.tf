@@ -32,14 +32,14 @@ provider "scaleway" {
 # L1 — substrat Kapsule (1 nœud DEV1-M, profil S)
 ###############################################################################
 module "aisia_scaleway_k8s" {
-  # Registre HCP privé (nécessite credentials) :
+  # Registre public Terraform :
   #   source  = "aisia-foundation/aisia/scaleway"
-  #   version = "6.14.51"
+  #   version = "6.14.52"
   source = "../../"
 
   org_id      = "acme"
   service_key = "C1"
-  image_tag   = "v6.14.51"
+  image_tag   = "v6.14.52"
   tier        = "saas"
 
   region       = "fr-par"
@@ -73,8 +73,8 @@ module "aisia_scaleway_k8s" {
 #
 # module "aisia_app" {
 #   source  = "aisia-foundation/cluster/aisia"
-#   version = "6.14.51"
-#   image_tag = "v6.14.51"
+#   version = "6.14.52"
+#   image_tag = "v6.14.52"
 #   tier      = "saas"
 #   domain    = "acme.aisia.fr"
 # }
